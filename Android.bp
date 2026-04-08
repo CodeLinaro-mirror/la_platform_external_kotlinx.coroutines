@@ -106,9 +106,11 @@ java_library {
     target: {
         host: {
             static_libs: ["kotlinx_coroutines-host"],
+            exported_static_libs: ["kotlinx_coroutines-host"],
         },
         android: {
             static_libs: ["kotlinx_coroutines-device"],
+            exported_static_libs: ["kotlinx_coroutines-device"],
         },
     },
     apex_available: [
